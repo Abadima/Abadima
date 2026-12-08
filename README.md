@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://i.ibb.co/bNM1YZV/github-header-image.webp)
+<img src="./assets/banner.svg" alt="Abadima, Canadian Full-Stack Developer" width="100%">
 
 <a href="https://www.abadima.dev/">
   <img src="https://img.shields.io/website?label=Website&style=for-the-badge&url=https://abadima.dev" alt="My Website">
@@ -28,7 +28,9 @@ Hey there! I usually go by Abadima, I'm an average person, who happens to know c
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/MikeCodesDotNET/ColoredBadges/master/svg/dev/languages/js.svg" alt="JavaScript" style="vertical-align:top; margin:4px">
+  <img src="./assets/badges/typescript.svg" alt="TypeScript" style="vertical-align:top; margin:4px">
   <img src="https://raw.githubusercontent.com/MikeCodesDotNET/ColoredBadges/master/svg/dev/languages/python.svg" alt="Python" style="vertical-align:top; margin:4px">
+  <img src="https://raw.githubusercontent.com/MikeCodesDotNET/ColoredBadges/master/svg/dev/languages/rust.svg" alt="Rust" style="vertical-align:top; margin:4px">
   <img src="https://raw.githubusercontent.com/MikeCodesDotNET/ColoredBadges/master/svg/dev/languages/html.svg" alt="HTML/CSS" style="vertical-align:top; margin:4px">
   <img src="https://raw.githubusercontent.com/MikeCodesDotNET/ColoredBadges/master/svg/dev/languages/java.svg" alt="Java" style="vertical-align:top; margin:4px">
   <img src="https://raw.githubusercontent.com/nixcd/NixCD/main/lua.svg" alt="ROBLOX LUA" style="vertical-align:top; margin:4px">
@@ -43,6 +45,7 @@ Hey there! I usually go by Abadima, I'm an average person, who happens to know c
   <img src="https://raw.githubusercontent.com/MikeCodesDotNET/ColoredBadges/master/svg/dev/frameworks/nodejs_larger.svg" alt="Node.js" style="vertical-align:top; margin:4px">
   <img src="https://raw.githubusercontent.com/MikeCodesDotNET/ColoredBadges/master/svg/dev/frameworks/wpf.svg" alt="WPF" style="vertical-align:top; margin:4px">
   <img src="https://raw.githubusercontent.com/MikeCodesDotNET/ColoredBadges/master/svg/dev/frameworks/react.svg" alt="React" style="vertical-align:top; margin:4px">
+  <img src="./assets/badges/svelte.svg" alt="Svelte" style="vertical-align:top; margin:4px">
 </p>
 
 ---
