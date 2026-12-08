@@ -64,9 +64,9 @@ Hey there! I usually go by Abadima, I'm an average person, who happens to know c
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Abadima&show_icons=true&count_private=true&hide_border=true&theme=midnight-purple" />
+<img src="https://github-stats-extended.vercel.app/api?username=Abadima&show_icons=true&count_private=true&hide_border=true&theme=midnight-purple" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abadima&layout=compact&hide_border=true&theme=midnight-purple" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Abadima&layout=compact&hide_border=true&theme=midnight-purple" />
 
 </div>
 
